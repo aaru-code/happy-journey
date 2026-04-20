@@ -1,0 +1,22 @@
+{
+  "user_id": "_api_test_",
+  "name": "",
+  "created_at": "2026-02-26T15:52:31.769960",
+  "mood_history": {
+    "excited": 1,
+    "happy": 1
+  },
+  "interest_history": {
+    "beach": 1,
+    "food": 1
+  },
+  "past_trips": [],
+  "sessions": [
+    {
+      "date": "2026-02-26T15:52:31.770167",
+      "duration_mins": 5.0
+    }
+  ],
+  "explicit_prefs": {},
+  "last_updated": "2026-02-26T15:52:31.770174"
+}
